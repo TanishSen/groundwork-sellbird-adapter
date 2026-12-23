@@ -1,0 +1,8 @@
+# Cloned by scripts/bootstrap.sh
+services/sellbird-engine/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.DS_Store
